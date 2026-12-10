@@ -1,1 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="256" fill="#252b22"/><circle cx="256" cy="256" r="226" fill="none" stroke="#c4a46a" stroke-width="5"/><circle cx="256" cy="256" r="202" fill="none" stroke="#c4a46a" stroke-width="1.5"/><g fill="#c4a46a" font-family="Georgia,serif" text-anchor="middle"><text x="256" y="180" font-size="36" letter-spacing="8">LE</text><text x="256" y="274" font-size="80" letter-spacing="3">COMPTOIR</text><text x="256" y="337" font-size="66" letter-spacing="5">D’OR</text><text x="256" y="392" font-size="19" letter-spacing="7">CUISINE · PARTAGE</text></g><path d="M140 215h232" stroke="#c4a46a" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+<title id="title">Le Bouquet Garni</title><desc id="desc">Emblème botanique et nom du restaurant Le Bouquet Garni</desc>
+<rect width="640" height="640" rx="320" fill="#203b2d"/>
+<circle cx="320" cy="320" r="286" fill="none" stroke="#c6a56a" stroke-width="3"/>
+<circle cx="320" cy="320" r="268" fill="none" stroke="#c6a56a" stroke-width="1.2" opacity=".65"/>
+<g fill="none" stroke="#d8c69c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M320 226 C275 177 244 126 265 89 C304 98 328 147 320 226Z" fill="#71845a"/>
+<path d="M320 226 C365 177 396 126 375 89 C336 98 312 147 320 226Z" fill="#71845a"/>
+<path d="M320 226 C258 213 204 191 201 151 C242 137 287 173 320 226Z" fill="#71845a"/>
+<path d="M320 226 C382 213 436 191 439 151 C398 137 353 173 320 226Z" fill="#71845a"/>
+<path d="M320 222 C320 178 320 139 320 103"/>
+<path d="M320 225 C290 260 278 283 266 300 M320 225 C350 260 362 283 374 300"/>
+</g>
+<path d="M255 317 Q320 286 385 317" fill="none" stroke="#c6a56a" stroke-width="2"/>
+<g text-anchor="middle" fill="#f6f3ea" font-family="Georgia,serif">
+<text x="320" y="383" font-size="34" letter-spacing="9">LE</text>
+<text x="320" y="449" font-size="58" letter-spacing="2">BOUQUET</text>
+<text x="320" y="510" font-size="58" letter-spacing="5">GARNI</text>
+</g>
+<path d="M185 542H455" stroke="#c6a56a" stroke-width="2"/>
+<text x="320" y="573" text-anchor="middle" fill="#d8c69c" font-family="Arial,sans-serif" font-size="13" letter-spacing="5">CUISINE · SAVEURS · PARTAGE</text>
+</svg>

@@ -1,11 +1,18 @@
-# Fère Allure — Institut de beauté
+# Le Bouquet Garni — Restaurant à San-Pédro
 
-Adaptation du site d’origine à l’identité Fère Allure. Le site conserve la structure, les animations, les interactions et la navigation, avec une charte beige/crème, champagne/or et noir.
+Site vitrine du restaurant Le Bouquet Garni, adapté avec une identité visuelle botanique et gastronomique : vert profond, sauge, ivoire et or doux.
+
+## Identité et informations intégrées
+
+- Adresse publiée : 01, San-Pédro, Côte d’Ivoire
+- Téléphone / WhatsApp : +225 07 07 69 58 53
+- Horaires indiqués : mardi au dimanche, 10 h – 00 h 30 ; lundi fermé
+- Spécialités mises en avant : poissons, fruits de mer, gambas, salades et pâtes
+- Logo, favicon et visuel Open Graph personnalisés
 
 ## Démarrer
 
 - `npm install`
 - `npm run dev`
-- `npm run build` pour produire la version de production
 
-Le logo fourni est inclus dans `public/fere-allure-logo.jpg`. Les photos de couverture et de galerie utilisent des images Unsplash distantes. Les coordonnées directes n’étant pas fournies, aucun numéro ou e-mail de l’ancien établissement n’est repris. Le formulaire prépare et copie le message de contact.
+Le site conserve React, Vite, GSAP, les animations, la navigation responsive, la galerie, le menu interactif, la réservation et les liens WhatsApp. Les photographies culinaires et d'ambiance sont chargées depuis Unsplash.
