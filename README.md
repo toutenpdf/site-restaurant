@@ -1,6 +1,6 @@
-# Fère Allure — Institut de beauté
+# California Grill — Fast Food à San Pedro
 
-Adaptation du site d’origine à l’identité Fère Allure. Le site conserve la structure, les animations, les interactions et la navigation, avec une charte beige/crème, champagne/or et noir.
+Site vitrine adapté à l’identité California Grill à partir du projet fourni. La structure, les animations GSAP, la navigation responsive, la galerie, la carte interactive, la FAQ, le formulaire de commande WhatsApp et les actions flottantes sont conservés.
 
 ## Démarrer
 
@@ -8,4 +8,4 @@ Adaptation du site d’origine à l’identité Fère Allure. Le site conserve l
 - `npm run dev`
 - `npm run build` pour produire la version de production
 
-Le logo fourni est inclus dans `public/fere-allure-logo.jpg`. Les photos de couverture et de galerie utilisent des images Unsplash distantes. Les coordonnées directes n’étant pas fournies, aucun numéro ou e-mail de l’ancien établissement n’est repris. Le formulaire prépare et copie le message de contact.
+Le logo et la photo de la carte fournis sont inclus dans `public/`. Les visuels culinaires complémentaires utilisent des images Unsplash distantes. Les tarifs et horaires n’étant pas lisibles ou confirmés sur les éléments fournis, le site invite les visiteurs à contacter l’établissement pour les vérifier.
